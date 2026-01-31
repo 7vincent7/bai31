@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Hệ thống chính trị ở Việt Nam</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #74ebd5, #9face6);
+            min-height: 100vh;
+            margin: 0;
+            padding: 40px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: #fff;
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 5px;
+        }
+
+        .author {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 14px;
+        }
+
+        /* ===== MỤC LỚN ===== */
+        .main-btn {
+            width: 100%;
+            padding: 14px;
+            margin-top: 10px;
+            border: none;
+            border-radius: 8px;
+            background: #6c63ff;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            text-align: left;
+        }
+
+        .main-content {
+            display: none;
+            padding: 15px;
+            border-left: 4px solid #6c63ff;
+            margin-bottom: 10px;
+        }
+
+        /* ===== MỤC NHỎ ===== */
+        .sub-btn {
+            width: 100%;
+            padding: 10px;
+            margin-top: 8px;
+            border: none;
+            border-radius: 6px;
+            background: #f0f0f0;
+            cursor: pointer;
+            text-align: left;
+            font-weight: bold;
+        }
+
+        .sub-content {
+            display: none;
+            padding: 10px 15px;
+            margin-left: 15px;
+            border-left: 3px solid #ccc;
+        }
+
+        /* ===== MỤC RẤT NHỎ (CHI TIẾT) ===== */
+        .detail {
+            margin-top: 8px;
+            padding: 10px;
+            background: #fafafa;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>📚 Hệ thống chính trị ở Việt Nam</h2>
+    <div class="author">Tác giả: <strong>2/ Nguyễn Đình Linh</strong></div>
+
+    <!-- ===== MỤC 1 ===== -->
+<button class="main-btn" onclick="toggle('main1')">▶ Mục 1: Cấu trúc hệ thống chính trị ở Việt Nam</button>
+<div id="main1" class="main-content">
+
+    <button class="sub-btn" onclick="toggle('sub1-1')">➤ Mục 1.1: Khái niệm hệ thống chính trị Việt Nam</button>
+    <div id="sub1-1" class="sub-content">
+        <div class="detail">
+            Hệ thống chính trị ở Việt Nam là tổng thể các tổ chức chính trị – xã hội hoạt động dưới sự lãnh đạo của Đảng Cộng sản Việt Nam nhằm thực hiện quyền lực của Nhân dân. 
+            Hệ thống này vận hành theo nguyên tắc tất cả quyền lực nhà nước thuộc về Nhân dân, nền tảng là liên minh giữa giai cấp công nhân, giai cấp nông dân và đội ngũ trí thức.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub1-2')">➤ Mục 1.2: Đảng Cộng sản Việt Nam – Lực lượng lãnh đạo Nhà nước và xã hội</button>
+    <div id="sub1-2" class="sub-content">
+        <div class="detail">
+            Đảng Cộng sản Việt Nam là lực lượng lãnh đạo hệ thống chính trị và toàn xã hội. Đảng đề ra đường lối, chiến lược phát triển đất nước, 
+            định hướng các chính sách lớn và giám sát việc tổ chức thực hiện. Đảng hoạt động trong khuôn khổ Hiến pháp và pháp luật, 
+            đồng thời thường xuyên đổi mới phương thức lãnh đạo để đáp ứng yêu cầu phát triển của đất nước trong giai đoạn hội nhập.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub1-3')">➤ Mục 1.3: Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam</button>
+    <div id="sub1-3" class="sub-content">
+        <div class="detail">
+            Nhà nước là trung tâm của hệ thống chính trị, thực hiện quyền lập pháp, hành pháp và tư pháp nhằm quản lý xã hội bằng pháp luật.
+            Bộ máy nhà nước gồm:
+            <br><br>
+            - <b>Quốc hội:</b> Cơ quan đại biểu cao nhất của Nhân dân, giữ quyền lập hiến và lập pháp, quyết định các vấn đề quan trọng của quốc gia và giám sát tối cao đối với toàn bộ hoạt động của Nhà nước.
+            <br>
+            - <b>Chủ tịch nước:</b> Người đứng đầu Nhà nước, thay mặt quốc gia về đối nội và đối ngoại, thống lĩnh lực lượng vũ trang.
+            <br>
+            - <b>Chính phủ:</b> Cơ quan hành chính cao nhất, tổ chức thi hành Hiến pháp và pháp luật, điều hành phát triển kinh tế – xã hội, bảo đảm quốc phòng – an ninh.
+            <br>
+            - <b>Tòa án nhân dân và Viện kiểm sát nhân dân:</b> Thực hiện quyền tư pháp, bảo vệ công lý, quyền con người và giữ vững pháp chế xã hội chủ nghĩa.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub1-4')">➤ Mục 1.4: Mặt trận Tổ quốc Việt Nam</button>
+    <div id="sub1-4" class="sub-content">
+        <div class="detail">
+            Mặt trận Tổ quốc Việt Nam là liên minh chính trị, tổ chức đại diện cho khối đại đoàn kết toàn dân tộc. 
+            Mặt trận tập hợp các tổ chức chính trị – xã hội, các cá nhân tiêu biểu và tầng lớp nhân dân; 
+            phát huy quyền làm chủ của Nhân dân, tham gia xây dựng Đảng và Nhà nước, đồng thời thực hiện vai trò giám sát và phản biện xã hội.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub1-5')">➤ Mục 1.5: Các tổ chức chính trị – xã hội</button>
+    <div id="sub1-5" class="sub-content">
+        <div class="detail">
+            Các tổ chức chính trị – xã hội là cầu nối giữa Nhân dân với Đảng và Nhà nước, đại diện bảo vệ quyền và lợi ích hợp pháp của hội viên, đoàn viên. 
+            Những tổ chức tiêu biểu gồm:
+            <br><br>
+            - Tổng Liên đoàn Lao động Việt Nam  
+            <br>
+            - Đoàn Thanh niên Cộng sản Hồ Chí Minh  
+            <br>
+            - Hội Liên hiệp Phụ nữ Việt Nam  
+            <br>
+            - Hội Nông dân Việt Nam  
+            <br>
+            - Hội Cựu chiến binh Việt Nam  
+            <br><br>
+            Các tổ chức này góp phần vận động Nhân dân tham gia phát triển kinh tế, văn hóa, xã hội và bảo vệ Tổ quốc.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub1-6')">➤ Mục 1.6: Nguyên tắc tổ chức và hoạt động của hệ thống chính trị</button>
+    <div id="sub1-6" class="sub-content">
+        <div class="detail">
+            Hệ thống chính trị Việt Nam được tổ chức và vận hành theo các nguyên tắc cơ bản như:
+            <br><br>
+            - Bảo đảm quyền lực thuộc về Nhân dân.  
+            <br>
+            - Tập trung dân chủ – kết hợp giữa sự lãnh đạo thống nhất và phát huy dân chủ rộng rãi.  
+            <br>
+            - Pháp quyền xã hội chủ nghĩa – quản lý xã hội bằng Hiến pháp và pháp luật.  
+            <br>
+            - Phân công, phối hợp và kiểm soát quyền lực giữa các cơ quan nhà nước.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub1-7')">➤ Mục 1.7: Hệ thống chính trị ở cơ sở</button>
+    <div id="sub1-7" class="sub-content">
+        <div class="detail">
+            Ở địa phương, hệ thống chính trị được tổ chức từ cấp tỉnh, huyện đến xã, phường, thị trấn. 
+            Cấp ủy Đảng lãnh đạo toàn diện; Hội đồng nhân dân quyết định các vấn đề quan trọng ở địa phương; 
+            Ủy ban nhân dân tổ chức thực hiện; cùng với đó là Mặt trận và các đoàn thể vận động Nhân dân tham gia quản lý xã hội.
+            Đây là cấp gần dân nhất, giữ vai trò trực tiếp trong việc đưa chủ trương, chính sách vào cuộc sống.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub1-8')">➤ Mục 1.8: Xu hướng đổi mới và hoàn thiện hệ thống chính trị hiện nay</button>
+    <div id="sub1-8" class="sub-content">
+        <div class="detail">
+            Việt Nam đang tiếp tục đổi mới hệ thống chính trị theo hướng tinh gọn, hiệu lực và hiệu quả; 
+            đẩy mạnh cải cách hành chính, chuyển đổi số trong quản lý nhà nước, nâng cao tính minh bạch và trách nhiệm giải trình. 
+            Đồng thời, Nhà nước chú trọng phòng chống tham nhũng, tiêu cực, xây dựng bộ máy phục vụ Nhân dân và thúc đẩy phát triển bền vững trong bối cảnh toàn cầu hóa.
+        </div>
+    </div>
+
+</div>
+
+
+    <!-- ===== MỤC 2 ===== -->
+<button class="main-btn" onclick="toggle('main2')">▶ Mục 2: Cơ chế vận hành "Đảng lãnh đạo, Nhà nước quản lý, Nhân dân làm chủ"</button>
+<div id="main2" class="main-content">
+
+    <button class="sub-btn" onclick="toggle('sub2-1')">➤ Mục 2.1: Khái niệm chung về cơ chế vận hành hệ thống chính trị</button>
+    <div id="sub2-1" class="sub-content">
+        <div class="detail">
+            Cơ chế “Đảng lãnh đạo, Nhà nước quản lý, Nhân dân làm chủ” là nguyên tắc cơ bản trong tổ chức và hoạt động của hệ thống chính trị Việt Nam hiện nay. 
+            Cơ chế này bảo đảm quyền lực thuộc về Nhân dân, đồng thời tạo sự thống nhất trong định hướng phát triển đất nước. 
+            Ba yếu tố có mối quan hệ chặt chẽ, hỗ trợ và kiểm soát lẫn nhau nhằm xây dựng một Nhà nước pháp quyền xã hội chủ nghĩa của Nhân dân, do Nhân dân và vì Nhân dân.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub2-2')">➤ Mục 2.2: Đảng Cộng sản Việt Nam giữ vai trò lãnh đạo</button>
+    <div id="sub2-2" class="sub-content">
+        <div class="detail">
+            Đảng Cộng sản Việt Nam là lực lượng lãnh đạo Nhà nước và xã hội, xác định đường lối, chiến lược phát triển và các chủ trương lớn của quốc gia. 
+            Đảng lãnh đạo thông qua cương lĩnh, nghị quyết, công tác tuyên truyền, tổ chức cán bộ và kiểm tra, giám sát. 
+            Đồng thời, Đảng hoạt động trong khuôn khổ Hiến pháp và pháp luật, không đứng trên Nhà nước mà định hướng để Nhà nước thực hiện hiệu quả quyền lực của Nhân dân.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub2-3')">➤ Mục 2.3: Nhà nước thực hiện chức năng quản lý xã hội bằng pháp luật</button>
+    <div id="sub2-3" class="sub-content">
+        <div class="detail">
+            Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam là công cụ chủ yếu để tổ chức và quản lý xã hội. 
+            Thông qua Hiến pháp và hệ thống pháp luật, Nhà nước điều hành nền kinh tế, bảo đảm an sinh xã hội, giữ vững quốc phòng – an ninh và mở rộng quan hệ đối ngoại.
+            Bộ máy nhà nước được phân công thành lập pháp, hành pháp và tư pháp nhằm nâng cao hiệu lực quản lý, đồng thời bảo đảm quyền con người và quyền công dân.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub2-4')">➤ Mục 2.4: Nhân dân là chủ thể của quyền lực nhà nước</button>
+    <div id="sub2-4" class="sub-content">
+        <div class="detail">
+            Nhân dân thực hiện quyền làm chủ thông qua hai hình thức chính: dân chủ đại diện và dân chủ trực tiếp. 
+            Người dân tham gia bầu cử đại biểu Quốc hội và Hội đồng nhân dân các cấp, góp ý xây dựng chính sách, giám sát hoạt động của bộ máy công quyền. 
+            Ngoài ra, các hình thức như trưng cầu ý dân, đối thoại, tiếp công dân và phản biện xã hội ngày càng được chú trọng nhằm phát huy vai trò làm chủ của Nhân dân.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub2-5')">➤ Mục 2.5: Mối quan hệ phối hợp giữa Đảng, Nhà nước và Nhân dân</button>
+    <div id="sub2-5" class="sub-content">
+        <div class="detail">
+            Đảng đề ra định hướng phát triển; Nhà nước thể chế hóa thành pháp luật và tổ chức thực hiện; Nhân dân tham gia, giám sát và thụ hưởng thành quả. 
+            Sự phối hợp nhịp nhàng giữa ba chủ thể giúp bảo đảm ổn định chính trị, thúc đẩy phát triển kinh tế – xã hội và nâng cao chất lượng quản trị quốc gia.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub2-6')">➤ Mục 2.6: Phát huy dân chủ gắn với tăng cường pháp quyền</button>
+    <div id="sub2-6" class="sub-content">
+        <div class="detail">
+            Việt Nam chú trọng mở rộng dân chủ đi đôi với giữ vững kỷ cương, thượng tôn pháp luật. 
+            Mọi tổ chức và cá nhân đều bình đẳng trước pháp luật; quyền lực nhà nước được kiểm soát thông qua cơ chế giám sát của Quốc hội, Mặt trận Tổ quốc, báo chí và Nhân dân. 
+            Đây là nền tảng quan trọng để xây dựng xã hội công bằng, minh bạch và phát triển bền vững.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub2-7')">➤ Mục 2.7: Đổi mới cơ chế vận hành trong bối cảnh hiện đại</button>
+    <div id="sub2-7" class="sub-content">
+        <div class="detail">
+            Trong giai đoạn hiện nay, cơ chế vận hành tiếp tục được hoàn thiện theo hướng tinh gọn bộ máy, nâng cao hiệu quả quản lý và đẩy mạnh chuyển đổi số quốc gia. 
+            Nhà nước xây dựng nền hành chính phục vụ, tăng cường công khai – minh bạch, phòng chống tham nhũng và cải cách thủ tục hành chính. 
+            Qua đó, vai trò lãnh đạo của Đảng được củng cố, hiệu lực quản lý của Nhà nước được nâng cao và quyền làm chủ của Nhân dân ngày càng được bảo đảm.
+        </div>
+    </div>
+
+</div>
+
+
+    <!-- ===== MỤC 3 ===== -->
+<button class="main-btn" onclick="toggle('main3')">▶ 3. Nguyên tắc Vận hành</button>
+<div id="main3" class="main-content">
+
+    <button class="sub-btn" onclick="toggle('sub3-1')">▶ 3.1 Đảng lãnh đạo, Nhà nước quản lý, Nhân dân làm chủ</button>
+    <div id="sub3-1" class="sub-content">
+        <div class="detail">
+            Đây là nguyên tắc cốt lõi trong vận hành hệ thống chính trị Việt Nam. 
+            Đảng Cộng sản Việt Nam giữ vai trò lãnh đạo toàn diện, định hướng đường lối phát triển đất nước. 
+            Nhà nước tổ chức thực hiện thông qua hệ thống pháp luật, chính sách và bộ máy quản lý. 
+            Nhân dân là chủ thể quyền lực, tham gia quản lý xã hội thông qua bầu cử, giám sát và các hình thức dân chủ trực tiếp hoặc đại diện.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub3-2')">▶ 3.2 Nguyên tắc tập trung dân chủ</button>
+    <div id="sub3-2" class="sub-content">
+        <div class="detail">
+            Tập trung dân chủ là nguyên tắc tổ chức cơ bản nhằm bảo đảm sự thống nhất trong lãnh đạo và điều hành. 
+            Mọi quyết định quan trọng được thảo luận dân chủ trước khi ban hành, nhưng khi đã được thông qua thì phải chấp hành nghiêm túc. 
+            Nguyên tắc này giúp cân bằng giữa quyền tham gia ý kiến và yêu cầu kỷ luật, tạo nên sự đồng bộ trong toàn hệ thống chính trị.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub3-3')">▶ 3.3 Thượng tôn Hiến pháp và pháp luật (Nhà nước pháp quyền xã hội chủ nghĩa)</button>
+    <div id="sub3-3" class="sub-content">
+        <div class="detail">
+            Hệ thống chính trị hoạt động trên cơ sở Hiến pháp và pháp luật, bảo đảm mọi tổ chức và cá nhân đều bình đẳng trước pháp luật. 
+            Nhà nước quản lý xã hội bằng pháp luật nhằm duy trì trật tự, ổn định và phát triển. 
+            Đồng thời, pháp luật cũng là công cụ bảo vệ quyền con người, quyền công dân và lợi ích hợp pháp của các tổ chức trong xã hội.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub3-4')">▶ 3.4 Bảo đảm quyền làm chủ và tăng cường giám sát của Nhân dân</button>
+    <div id="sub3-4" class="sub-content">
+        <div class="detail">
+            Nhân dân tham gia vào quá trình xây dựng và kiểm soát quyền lực nhà nước thông qua Quốc hội, Hội đồng nhân dân, Mặt trận Tổ quốc 
+            và các tổ chức chính trị – xã hội. Hoạt động giám sát giúp nâng cao tính minh bạch, phòng chống tham nhũng và củng cố niềm tin xã hội. 
+            Đây là yếu tố quan trọng để hệ thống chính trị vận hành hiệu quả và đúng định hướng phục vụ lợi ích chung.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub3-5')">▶ 3.5 Phối hợp và kiểm soát quyền lực giữa các cơ quan trong hệ thống</button>
+    <div id="sub3-5" class="sub-content">
+        <div class="detail">
+            Quyền lực nhà nước được phân công giữa các cơ quan lập pháp, hành pháp và tư pháp, đồng thời có sự phối hợp chặt chẽ để thực hiện chức năng chung. 
+            Cơ chế kiểm soát quyền lực giúp hạn chế lạm quyền, nâng cao hiệu lực quản lý và bảo đảm mọi hoạt động đều hướng tới sự phát triển bền vững của đất nước.
+        </div>
+    </div>
+
+</div>
+
+
+    <!-- ===== MỤC 4 ===== -->
+<button class="main-btn" onclick="toggle('main4')">▶ 4. Đặc điểm của hệ thống chính trị Việt Nam</button>
+<div id="main4" class="main-content">
+
+    <button class="sub-btn" onclick="toggle('sub4-1')">▶ 4.1 Sự lãnh đạo của Đảng Cộng sản Việt Nam</button>
+    <div id="sub4-1" class="sub-content">
+        <div class="detail">
+            Hệ thống chính trị Việt Nam đặt dưới sự lãnh đạo của Đảng Cộng sản Việt Nam – lực lượng duy nhất lãnh đạo Nhà nước và xã hội theo quy định của Hiến pháp. 
+            Đảng đề ra đường lối, chiến lược phát triển đất nước, đồng thời định hướng các chính sách lớn nhằm bảo đảm ổn định chính trị, phát triển kinh tế và hội nhập quốc tế.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub4-2')">▶ 4.2 Nhà nước pháp quyền xã hội chủ nghĩa của Nhân dân, do Nhân dân, vì Nhân dân</button>
+    <div id="sub4-2" class="sub-content">
+        <div class="detail">
+            Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam được tổ chức và hoạt động trên cơ sở Hiến pháp và pháp luật, bảo đảm quyền lực thuộc về Nhân dân. 
+            Nhà nước thực hiện chức năng quản lý xã hội bằng pháp luật, đồng thời chú trọng bảo vệ quyền con người, quyền công dân và thúc đẩy công bằng xã hội.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub4-3')">▶ 4.3 Tính thống nhất nhưng có phân công và phối hợp quyền lực</button>
+    <div id="sub4-3" class="sub-content">
+        <div class="detail">
+            Quyền lực nhà nước là thống nhất nhưng được phân công giữa các cơ quan lập pháp, hành pháp và tư pháp. 
+            Các cơ quan này phối hợp chặt chẽ và có cơ chế kiểm soát lẫn nhau nhằm nâng cao hiệu quả quản lý, hạn chế lạm quyền và bảo đảm hoạt động minh bạch.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub4-4')">▶ 4.4 Vai trò làm chủ của Nhân dân</button>
+    <div id="sub4-4" class="sub-content">
+        <div class="detail">
+            Nhân dân là chủ thể của quyền lực nhà nước, thực hiện quyền làm chủ thông qua bầu cử, tham gia quản lý nhà nước và xã hội, cũng như thông qua các tổ chức đại diện 
+            như Mặt trận Tổ quốc Việt Nam và các đoàn thể chính trị – xã hội. Việc mở rộng dân chủ đi đôi với tăng cường kỷ cương, pháp luật.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub4-5')">▶ 4.5 Gắn bó mật thiết giữa Đảng, Nhà nước và Nhân dân</button>
+    <div id="sub4-5" class="sub-content">
+        <div class="detail">
+            Một đặc điểm quan trọng là mối quan hệ chặt chẽ giữa Đảng, Nhà nước và Nhân dân. 
+            Các chủ trương, chính sách được xây dựng trên cơ sở lợi ích chung và hướng tới nâng cao đời sống vật chất, tinh thần cho người dân, 
+            đồng thời củng cố khối đại đoàn kết toàn dân tộc.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub4-6')">▶ 4.6 Tính ổn định chính trị gắn với đổi mới và hội nhập</button>
+    <div id="sub4-6" class="sub-content">
+        <div class="detail">
+            Hệ thống chính trị Việt Nam chú trọng giữ vững ổn định để tạo nền tảng cho phát triển lâu dài, đồng thời không ngừng đổi mới phương thức lãnh đạo, 
+            cải cách hành chính và hoàn thiện thể chế kinh tế thị trường định hướng xã hội chủ nghĩa. 
+            Quá trình hội nhập quốc tế sâu rộng cũng góp phần nâng cao vị thế và năng lực quản trị quốc gia.
+        </div>
+    </div>
+
+</div>
+
+
+</div>
+
+<script>
+    function toggle(id) {
+        const el = document.getElementById(id);
+        el.style.display = (el.style.display === "block") ? "none" : "block";
+    }
+</script>
+
+</body>
+</html>
